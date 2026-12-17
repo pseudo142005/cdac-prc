@@ -1,3 +1,2 @@
-num=1
-num2=2
-print(num+num2)
+This is line 1.
+This is line 2.
